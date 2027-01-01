@@ -13,8 +13,26 @@ window.KRTN_DATA = {
       title: 'Menyusuri Jejak Awal Mataram di Sudut Bata Merah Kotagede',
       subtitle:
         'Panduan cerita singkat untuk memahami makna di balik gapura, masjid tertua, sendang, hingga kompleks makam raja-raja—langsung dari genggamanmu.',
-      image: 'assets/images/hero-kotagede.jpg',
-      imageAlt: 'Suasana pagi di gerbang bata merah Masjid Gede Mataram Kotagede, Yogyakarta',
+      image: 'assets/images/jero-makam.jpg',
+      imageAlt: 'Suasana bagian dalam kawasan Makam Raja-Raja Mataram Kotagede',
+      heroImages: [
+        {
+          src: 'assets/images/jero-makam.jpg',
+          alt: 'Suasana bagian dalam kawasan Makam Raja-Raja Mataram Kotagede',
+        },
+        {
+          src: 'assets/images/mejid-gede.jpg',
+          alt: 'Kawasan Masjid Gede Mataram Kotagede, Yogyakarta',
+        },
+        {
+          src: 'assets/images/plang-makam.jpeg',
+          alt: 'Plang penanda kawasan Makam Raja-Raja Mataram Kotagede',
+        },
+        {
+          src: 'assets/images/pos-makaam.jpg',
+          alt: 'Pos penjagaan abdi dalem di kawasan Makam Raja-Raja Kotagede',
+        },
+      ],
     },
   },
   categories: [
@@ -30,244 +48,257 @@ window.KRTN_DATA = {
       order: 1,
       title: 'Gapura Paduraksa',
       shortDesc:
-        'Gerbang bata merah bergaya Hindu-Jawa yang menjadi batas antara dunia luar dan kawasan suci.',
-      articleId: 'gapura-berbentuk-candi',
+        'Gerbang beratap berhias kala, kelir (aling-aling), dan pagar bata yang membentuk hierarki ruang suci kawasan.',
+      articleId: 'hierarki-ruang-pasarean-agung',
     },
     {
       order: 2,
-      title: 'Masjid Gede Mataram',
+      title: 'Masjid Gedhe Mataram',
       shortDesc:
-        'Masjid tertua di Yogyakarta yang berdiri sejak 1587 dan masih hidup sebagai pusat ibadah warga.',
-      articleId: 'masjid-tertua-yogyakarta',
+        'Masjid tertua di Yogyakarta yang dibangun Sultan Agung pada 1640 M secara gotong royong dan masih aktif hingga kini.',
+      articleId: 'masjid-gedhe-mataram-1640',
     },
     {
       order: 3,
       title: 'Sendang Seliran',
       shortDesc:
-        'Dua kolam mata air peninggalan abad ke-16 yang dipercaya tak pernah kering meski kemarau panjang.',
-      articleId: 'sendang-seliran-abad-16',
+        'Kolam mata air peninggalan Mataram Islam dengan tradisi tahunan Nawu Sendang Seliran yang sarat makna kesucian.',
+      articleId: 'tradisi-nawu-sendang-seliran',
     },
     {
       order: 4,
       title: 'Kompleks Makam Raja-Raja Mataram',
       shortDesc:
-        'Peristirahatan terakhir Panembahan Senopati dan keluarga pendiri Dinasti Mataram Islam.',
-      articleId: 'tata-krama-makam-raja',
+        'Bekas kediaman Ki Ageng Pemanahan di Alas Mentaok yang menjadi peristirahatan terakhir keluarga pendiri Mataram Islam.',
+      articleId: 'alas-mentaok-ke-makam-raja',
     },
   ],
   articles: [
     {
-      id: 'gapura-berbentuk-candi',
-      title: 'Mengapa Gapura Masjid Gede Mataram Berbentuk Seperti Candi?',
+      id: 'arsitektur-masjid-gedhe-mataram',
+      title: 'Mengenal Arsitektur Masjid Gedhe Mataram: Saka Guru, Tajug, dan Ruang Kota Kotagede',
       category: 'Arsitektur',
       readTime: '3 mnt baca',
-      image: 'assets/images/gapura-paduraksa.jpg',
-      imageAlt: 'Detail gapura bata merah Paduraksa di kompleks Masjid Gede Mataram Kotagede',
+      image: 'assets/images/jero-masjid-artikel.jpeg',
+      imageAlt: 'Detail arsitektur tradisional Jawa pada kompleks Masjid Gedhe Mataram Kotagede',
       summary:
-        'Di balik gerbang bata merah ini tersimpan strategi dakwah damai yang merangkul budaya lama masyarakat Jawa.',
+        'Dari atap tajug tumpang tiga hingga dinding batu putih dan jagang, arsitektur Masjid Gedhe Mataram adalah perpaduan kuat tradisi Jawa dan unsur Islam.',
       routeOrder: 1,
-      relatedIds: ['bata-merah-tanpa-semen', 'masjid-tertua-yogyakarta'],
+      relatedIds: ['hierarki-ruang-pasarean-agung', 'masjid-gedhe-mataram-1640'],
       didYouKnow:
-        'Bentuk gerbang beratap ini disebut Paduraksa, sementara gerbang terbelah tanpa atap disebut Candi Bentar. Keduanya lazim ditemukan pada kompleks pura dan candi era Majapahit.',
+        'Empat saka guru kayu yang menopang atap utama masjid ini berukuran sekitar 0,3 × 0,3 m² dengan tinggi 5 meter, dan berfungsi menopang atap tajug tumpang tiga khas Jawa.',
       sections: [
         {
-          heading: 'Kejutan Pertama di Pelataran Masjid',
+          heading: 'Bagian dari Struktur Ruang Kota Kotagede',
           paragraphs: [
-            'Begitu melangkah mendekati Masjid Gede Mataram dari jalan sempit Kotagede, hal pertama yang menyambutmu bukanlah kubah atau menara tinggi, melainkan sebuah gerbang bata merah berundak yang sekilas mirip pintu masuk candi Hindu-Buddha.',
-            'Banyak pengunjung berhenti sejenak di sini, mengira mereka salah masuk ke situs purbakala. Padahal, gerbang inilah pintu gerbang utama menuju salah satu masjid paling bersejarah di tanah Jawa.',
+            'Masjid Gedhe Mataram merupakan bagian dari kompleks bersejarah yang terhubung langsung dengan makam para raja dan tokoh awal Mataram Islam.',
+            'Letaknya yang berdekatan dengan pasar, makam, dan elemen ruang kota lainnya menunjukkan bahwa sejak awal masjid ini tidak berdiri sebagai bangunan terpisah, melainkan menyatu dalam struktur ruang Kotagede.',
           ],
         },
         {
-          heading: 'Diplomasi Budaya Abad ke-16',
+          heading: 'Saka Guru dan Atap Tajug Tumpang Tiga',
           paragraphs: [
-            'Saat Panembahan Senopati membangun masjid ini sekitar tahun 1587, masyarakat sekitar Kotagede masih sangat akrab dengan tradisi Hindu-Buddha. Mengubah tampilan ruang suci secara drastis justru bisa menciptakan jarak sosial.',
-            'Karena itu, arsitektur Paduraksa sengaja dipertahankan. Pesannya halus namun kuat: Islam hadir bukan untuk menghapus jati diri Jawa, melainkan berjalan berdampingan dan memberi makna baru.',
+            'Secara arsitektural, masjid ini memperlihatkan karakter kuat arsitektur tradisional Jawa yang berpadu dengan unsur Islam. Bangunan utamanya berbentuk persegi atau bujur sangkar dan ditopang empat saka guru dari kayu berdimensi sekitar 0,3 × 0,3 m² dengan tinggi 5 meter.',
+            'Keempat tiang utama ini menopang struktur atap tajug tumpang tiga—yaitu susunan atap bertingkat yang semakin mengecil ke arah puncak, sekaligus menjadi ciri visual paling khas dari masjid tradisional Jawa.',
           ],
         },
         {
-          heading: 'Ambang Transisi Batin',
+          heading: 'Material Batu Putih, Pawestren, dan Jagang',
           paragraphs: [
-            'Secara simbolis, melewati celah sempit Gapura Paduraksa mengajak siapa pun yang masuk untuk menundukkan kepala sejenak—meninggalkan hiruk-pikuk urusan duniawi di luar pagar sebelum menapaki ruang ibadah yang tenang.',
+            'Keunikan masjid juga terlihat dari material dan elemen bangunannya. Dinding ruang utama menggunakan balok-balok batu putih, sementara struktur bagian dalam didominasi kayu dengan mihrab di sisi barat serta mimbar kayu berukir.',
+            'Di bagian luar terdapat serambi, pawestren sebagai ruang ibadah bagi perempuan, serta jagang atau parit yang mengelilingi sebagian sisi kompleks masjid. Keseluruhan unsur ini menunjukkan bagaimana Masjid Mataram memadukan fungsi ibadah dengan karakter arsitektur Jawa era Mataram Islam.',
           ],
         },
       ],
     },
-    {
-      id: 'jejak-sunan-kalijaga',
-      title: 'Jejak Sunan Kalijaga dan Batu Gilang di Kotagede',
+{
+      id: 'pasarean-hastana-kitha-ageng',
+      title: 'Pasarean Hastana Kitha Ageng: Ratusan Makam & Cikal Bakal Kerajaan Mataram Islam',
       category: 'Tokoh',
-      readTime: '4 mnt baca',
-      image: 'assets/images/batu-gilang.jpg',
-      imageAlt: 'Batu Gilang berwarna hitam mengilap di pelataran teduh Kotagede',
+      readTime: '3 mnt baca',
+      image: 'assets/images/tokoh-artikel.jpg',
+      imageAlt: 'Kompleks Makam Raja-raja Mataram atau Pasarean Hastana Kitha Ageng di Kotagede',
       summary:
-        'Sebongkah batu hitam datar menyimpan kisah nasihat spiritual untuk pendiri Kerajaan Mataram Islam.',
+        'Dibangun pada 1589 oleh Panembahan Senopati, kompleks makam ini menyimpan sedikitnya 627 makam termasuk para perintis Kerajaan Mataram Islam.',
       routeOrder: null,
-      relatedIds: ['tata-krama-makam-raja', 'sendang-seliran-abad-16'],
+      relatedIds: ['alas-mentaok-ke-makam-raja', 'tradisi-nawu-sendang-seliran'],
       didYouKnow:
-        'Di permukaan Batu Gilang terdapat guratan kalimat dalam berbagai aksara—Latin, Jawa, Arab, hingga Prancis—yang konon dipahat jauh setelah masa Mataram awal sebagai pengingat tentang kekuasaan yang fana.',
+        'Menurut salah satu abdi dalem, terdapat sedikitnya 627 makam yang tercatat di dalam kompleks Pasarean Hastana Kitha Ageng—dan masih banyak lagi yang tidak tercatat.',
       sections: [
         {
-          heading: 'Batu Duduk Sang Penasihat',
+          heading: 'Dikelola Dua Keraton Besar',
           paragraphs: [
-            'Tidak jauh dari area makam dan masjid, terdapat sebuah pendopo kecil yang menaungi lempengan batu andesit hitam bernama Watu Gilang. Batu ini bukan sekadar hiasan taman, melainkan saksi bisu lahirnya strategi politik dan spiritual Mataram.',
-            'Dalam tutur lisan masyarakat Kotagede, batu datar ini sering digunakan Ki Ageng Pemanahan dan putranya, Danang Sutawijaya (Panembahan Senopati), untuk beristirahat dan berdialog.',
+            'Kotagede menyimpan harta karun budaya yang tak ternilai, salah satunya adalah Makam Raja-raja Mataram atau biasa disebut Pasarean Hastana Kitha Ageng. Kompleks ini dibangun oleh Panembahan Senopati pada tahun 1589 dan selesai pada 1606, tepat di sebelah barat Masjid Agung Kotagede.',
+            'Hingga kini, kawasan yang berada di Dusun Sayangan, Jagalan, Banguntapan, Bantul, Yogyakarta ini dikelola bersama oleh Kasultanan Yogyakarta dan Kasunanan Surakarta.',
           ],
         },
         {
-          heading: 'Restu dan Nasihat Sunan Kalijaga',
+          heading: 'Dari Kadipaten Pajang ke Kerajaan Mataram Islam',
           paragraphs: [
-            'Nama Sunan Kalijaga lekat dalam kisah berdirinya Alas Mentaok yang kelak menjadi Kotagede. Beliau dikenal sebagai wali yang paling luwes memadukan nilai Islam dengan kearifan lokal Jawa.',
-            'Nasihatnya kepada penguasa Mataram sederhana: kekuasaan sejati tidak dibangun dari ketakutan, melainkan dari keteduhan hati pemimpin yang mau mendengar rakyatnya.',
+            'Panembahan Senopati atau Danang Sutawijaya adalah putra dari Ki Ageng Pemanahan. Atas jasanya membantu Sultan Hadiwijaya (Jaka Tingkir) meredam pemberontakan Arya Penangsang, Ki Ageng Pemanahan mendapat hadiah berupa Alas Mentaok sebagai tanah perdikan.',
+            'Pada masa Ki Ageng Pemanahan, wilayah ini masih berupa kadipaten di bawah Kerajaan Pajang. Setelah beliau wafat, Sutawijaya diberi hak oleh Pangeran Benowo untuk melepaskan diri dari Pajang, lalu mendirikan Kerajaan Mataram Islam.',
           ],
         },
         {
-          heading: 'Mengapa Masih Dirawat Hingga Kini?',
+          heading: 'Tokoh Penting yang Dimakamkan di Sini',
           paragraphs: [
-            'Hingga hari ini, Watu Gilang tetap dijaga kebersihannya oleh para abdi dalem. Bagi peziarah yang tahu ceritanya, berdiri di sisi batu ini seperti menyimak percakapan sunyi antara seorang guru spiritual dan raja muda yang sedang merancang masa depan.',
+            'Kompleks makam ini dikelilingi tembok batu bata yang sisi timurnya menyatu dengan tembok Masjid Agung Kotagede, dengan pintu masuk di bagian selatan halaman masjid. Di dalamnya bersemayam sekitar 627 makam yang tercatat.',
+            'Sejumlah tokoh penting yang dimakamkan di sini antara lain Ki Ageng Pemanahan (perintis wangsa Mataram), Nyai Ageng Nis (nenek Panembahan Senopati), Kanjeng Panembahan Senopati, Prabu Hanyokrowati, Panembahan Joyoprono, hingga Sultan Hadiwijaya atau Jaka Tingkir.',
           ],
         },
       ],
     },
     {
-      id: 'sendang-seliran-abad-16',
-      title: 'Sendang Seliran: Sumber Air yang Tak Pernah Kering Sejak Abad ke-16',
+      id: 'tradisi-nawu-sendang-seliran',
+      title: 'Tradisi Nawu Sendang Seliran: Makna Simbolik di Balik Pembersihan Air Suci',
       category: 'Sendang Seliran',
-      readTime: '3 mnt baca',
-      image: 'assets/images/sendang-seliran.jpg',
+      readTime: '4 mnt baca',
+      image: 'assets/images/sendang-artikel.jpeg',
       imageAlt: 'Kolam mata air Sendang Seliran dengan dinding bata merah dan air jernih',
       summary:
-        'Dua kolam mata air di sisi selatan makam ini menjadi nadi kehidupan sekaligus simbol penyucian diri.',
+        'Bukan sekadar festival tahunan, tradisi Nawu Sendang Seliran menyimpan makna mendalam tentang kesucian, rasa syukur, dan penghormatan kepada Panembahan Senopati.',
       routeOrder: 3,
-      relatedIds: ['masjid-tertua-yogyakarta', 'tata-krama-makam-raja'],
+      relatedIds: ['masjid-gedhe-mataram-1640', 'alas-mentaok-ke-makam-raja'],
       didYouKnow:
-        'Sendang Seliran terbagi menjadi dua kolam terpisah: Sendang Kakung (untuk laki-laki) dan Sendang Putri (untuk perempuan), masing-masing dikelilingi tembok bata tinggi untuk menjaga privasi.',
+        'Dalam tradisi Nawu Sendang Seliran, benda-benda seperti siwur, jodhang, dan gunungan bukan sekadar properti upacara, melainkan simbol budaya yang sarat nilai mitos dan sejarah Mataram Islam.',
       sections: [
         {
-          heading: 'Oase di Balik Tembok Bata',
+          heading: 'Lebih dari Sekadar Perayaan Budaya',
           paragraphs: [
-            'Menuruni beberapa anak tangga di sisi selatan kompleks makam, suasana langsung terasa beberapa derajat lebih sejuk. Di sinilah Sendang Seliran berada—dua kolam mata air alami yang dikelilingi tembok bata kuno dan pepohonan rindang.',
-            'Di tengah panasnya siang Yogyakarta, gemericik air dan bayangan daun kamboja di permukaan kolam membuat tempat ini terasa seperti ruang jeda dari waktu.',
+            'Setiap tahun, masyarakat di lingkungan Makam Raja-Raja Mataram, Kotagede, menggelar tradisi Nawu Sendang Seliran—sebuah warisan Kerajaan Mataram Islam berupa ritual membersihkan air di dalam sendang.',
+            'Sayangnya, banyak orang masih menganggap tradisi ini hanya sebagai festival perayaan budaya biasa. Padahal, secara filosofis tradisi ini mengandung makna mendalam tentang kebersihan dan kesucian yang wajib dijaga oleh setiap manusia, sekaligus bentuk penghormatan kepada Panembahan Senopati dan keluarga kerajaan yang telah membuat sendang tersebut.',
           ],
         },
         {
-          heading: 'Air Kehidupan Sejak Masa Awal Mataram',
+          heading: 'Lima Bentuk Simbolik dalam Tradisi',
           paragraphs: [
-            'Menurut catatan sejarah lisan, mata air ini digali langsung atas prakarsa Ki Ageng Pemanahan dan Panembahan Senopati untuk memenuhi kebutuhan air bersih warga serta jamaah masjid.',
-            'Menariknya, meski Yogyakarta dilanda musim kemarau panjang, debit air Sendang Seliran nyaris tidak pernah benar-benar surut.',
+            'Di balik prosesinya, terdapat lima unsur simbolik yang saling berkaitan: mitos, bahasa, seni, sejarah, dan ilmu pengetahuan. Unsur mitos tercermin dari cara masyarakat memaknai benda-benda seperti siwur, jodhang, gunungan, dan air sendang itu sendiri.',
+            'Sementara itu, bahasa berperan penting dalam mengungkapkan nilai-nilai tradisi tersebut, sedangkan unsur seni yang tampak pada busana dan aksesori para peserta menjadi sarana mempererat kebersamaan warga Kotagede dalam merawat kebudayaan.',
           ],
         },
         {
-          heading: 'Adab Sebelum Masuk Area Suci',
+          heading: 'Rasa Syukur dan Penghormatan pada Sejarah',
           paragraphs: [
-            'Dahulu, sebelum berziarah ke makam raja, pengunjung membasuh muka atau bersuci di sendang ini. Kini, pengunjung tetap dipersilakan menikmati ketenangannya selama menjaga kebersihan air dan tidak membuang benda apa pun ke dalam kolam.',
+            'Secara keseluruhan, seluruh simbol dalam Nawu Sendang Seliran berpijak pada tiga fungsi utama: sebagai ungkapan rasa syukur kepada Sang Pencipta, penghormatan kepada sejarah kepemimpinan Panembahan Senopati, serta upaya pelestarian kebudayaan Jawa agar tetap hidup di tengah masyarakat Kotagede.',
           ],
         },
       ],
     },
     {
-      id: 'tata-krama-makam-raja',
-      title: 'Tata Krama dan Makna di Balik Kompleks Makam Raja-Raja Mataram',
+      id: 'alas-mentaok-ke-makam-raja',
+      title: 'Dari Alas Mentaok ke Makam Raja: Awal Mula Berdirinya Mataram di Kotagede',
       category: 'Makam Raja',
-      readTime: '4 mnt baca',
-      image: 'assets/images/makam-raja.jpg',
+      readTime: '3 mnt baca',
+      image: 'assets/images/makam-artikel.jpg',
       imageAlt: 'Pelataran teduh kompleks Makam Raja-Raja Mataram Kotagede dengan pintu kayu ukir',
       summary:
-        'Mengapa pengunjung diminta melepas alas kaki dan mengenakan busana tradisional? Ini filosofi di baliknya.',
+        'Bermula dari hadiah tanah perdikan berupa hutan belantara bernama Alas Mentaok, bekas kediaman Ki Ageng Pemanahan ini kini menjadi Kompleks Makam Raja Mataram Kotagede.',
       routeOrder: 4,
-      relatedIds: ['jejak-sunan-kalijaga', 'gapura-berbentuk-candi'],
+      relatedIds: ['pasarean-hastana-kitha-ageng', 'arsitektur-masjid-gedhe-mataram'],
       didYouKnow:
-        'Pakaian adat Jawa (peranakan untuk pria dan kemben/kebaya untuk wanita) yang disewakan di pintu masuk bukan sekadar aturan wisata, melainkan bentuk penyetaraan derajat di hadapan leluhur.',
+        'Lokasi tempat Ki Ageng Pemanahan dan keluarganya pertama kali membangun rumah di sebelah selatan pohon beringin Sunan Kalijaga kini berada tepat di dalam Kompleks Makam Raja Mataram Kotagede.',
       sections: [
         {
-          heading: 'Lebih dari Sekadar Latar Foto Vintage',
+          heading: 'Hadiah Tanah Perdikan: Alas Mentaok',
           paragraphs: [
-            'Tembok bata tinggi, pintu kayu jati berukir, dan pelataran berpasir halus membuat kompleks makam ini kerap memikat mata pencinta fotografi. Namun bagi masyarakat Yogyakarta, tempat ini adalah ruang aktif yang sangat dihormati.',
-            'Di dalam cungkup utama bersemayam Panembahan Senopati, pendiri Kerajaan Mataram Islam, beserta ayahandanya Ki Ageng Pemanahan dan sejumlah tokoh penting dinasti.',
+            'Mataram bermula dari tanah perdikan yang diberikan kepada Ki Ageng Pemanahan (putra Ki Ageng Enis, cucu Ki Ageng Sela) oleh Mas Karebet atau Jaka Tingkir, Sultan Kasultanan Pajang yang bergelar Sultan Hadiwijaya (1549–1582).',
+            'Pemberian ini merupakan balas jasa karena Ki Ageng Pemanahan telah membantu Kasultanan Pajang menghadapi perlawanan Arya Penangsang dari Jipang. Saat diberikan, tanah perdikan tersebut masih berupa hutan belantara yang dikenal dengan nama Alas Mentaok.',
           ],
         },
         {
-          heading: 'Filosofi Busana Peranakan',
+          heading: 'Membangun Rumah di Selatan Pohon Beringin',
           paragraphs: [
-            'Jika ingin masuk ke area inti makam pada jam ziarah, pengunjung diwajibkan mengenakan pakaian adat Jawa tanpa alas kaki dan menanggalkan aksesori modern seperti topi atau kacamata hitam.',
-            'Aturan ini dirancang agar setiap orang—dari kalangan mana pun ia berasal—hadir dengan kerendahan hati yang sama, tanpa pamer status sosial.',
+            'Ki Ageng Pemanahan berangkat menuju Alas Mentaok bersama Nyi Ageng Ngenis (orang tuanya), penasihatnya Ki Juru Mertani, putranya Danang Sutawijaya, serta dua menantunya yakni Raden Dadap Tulis dan Tumenggung Mayang.',
+            'Mereka mencari pohon beringin yang sebelumnya telah ditanam oleh Sunan Kalijaga. Setelah ditemukan, dipilihlah tanah di sebelah selatan pohon tersebut untuk membangun rumah dan halaman keluarga. Selama kurang lebih tujuh tahun, Ki Ageng Pemanahan membangun Alas Mentaok hingga berkembang menjadi Mataram dengan Kotagede sebagai pusat kekuasaannya.',
           ],
         },
         {
-          heading: 'Panduan Singkat untuk Pengunjung',
+          heading: 'Rumah Tinggal yang Menjadi Kompleks Makam',
           paragraphs: [
-            'Jika datang di luar jam buka cungkup utama, kamu tetap bisa menyusuri pelataran luar dengan tenang. Jaga suara tetap pelan, hindari memotret area dalam cungkup yang dilarang, dan sapa para abdi dalem yang berjaga dengan ramah.',
+            'Rumah dan halaman yang dahulu ditempati Ki Ageng Pemanahan bersama keluarga dan kerabatnya itu, saat ini berada di dalam Kompleks Makam Raja Mataram Kotagede.',
+            'Ketika Nyi Ageng Ngenis wafat, Ki Ageng Pemanahan menginginkan agar beliau dimakamkan di halaman rumah. Demikian pula sebelum wafat, Ki Ageng Pemanahan berpesan kepada putranya, Danang Sutawijaya, agar kelak dimakamkan di halaman rumah yang dahulu mereka tempati.',
           ],
         },
       ],
     },
     {
-      id: 'bata-merah-tanpa-semen',
-      title: 'Dinding Bata Merah Tanpa Semen: Rahasia Konstruksi Kuno Kotagede',
+      id: 'hierarki-ruang-pasarean-agung',
+      title: 'Gapura Paduraksa, Kelir, dan Pager: Hierarki Ruang di Pasarean Agung Kotagede',
       category: 'Arsitektur',
-      readTime: '3 mnt baca',
-      image: 'assets/images/bata-merah.jpg',
-      imageAlt: 'Susunan bata merah kuno tanpa semen dengan tekstur khas Kotagede',
+      readTime: '4 mnt baca',
+      image: 'assets/images/bangunan-makam-artikel.jpg',
+      imageAlt: 'Susunan bata merah dan gerbang Paduraksa di kompleks Pasarean Agung Kotagede',
       summary:
-        'Bagaimana tembok setinggi beberapa meter ini bisa bertahan ratusan tahun tanpa adukan semen modern?',
+        'Bukan sekadar kumpulan nisan, kompleks makam raja Mataram memiliki struktur ruang dan hierarki kesakralan yang dibentuk melalui gapura, kelir, dan pagar.',
       routeOrder: null,
-      relatedIds: ['gapura-berbentuk-candi', 'masjid-tertua-yogyakarta'],
+      relatedIds: ['arsitektur-masjid-gedhe-mataram', 'masjid-gedhe-mataram-1640'],
       didYouKnow:
-        "Teknik menggosok dua permukaan bata hingga rata dan menempelkannya dengan air disebut teknik 'kosod', warisan tukang bangunan Jawa sejak era Majapahit.",
+        'Di belakang Gapura Paduraksa terdapat kelir (aling-aling) yang memaksa pengunjung berbelok sebelum masuk—secara simbolis bermakna upaya untuk meredam niat buruk.',
       sections: [
         {
-          heading: 'Perhatikan Celah Antar-Bata',
+          heading: 'Struktur dan Hierarki Pasarean Agung',
           paragraphs: [
-            'Coba dekati dinding pagar keliling Masjid Gede Mataram atau kompleks makam. Jika diperhatikan dari jarak satu jengkal, kamu hampir tidak akan menemukan garis abu-abu adukan semen di antara susunan batanya.',
-            'Bata-bata berukuran lebih besar dan lebih tebal daripada bata modern ini menempel begitu rapat, seolah menyatu.',
+            'Di bagian belakang yang terhubung langsung dengan kompleks masjid terdapat Kompleks Makam Raja-Raja Mataram, yang dikenal sebagai Pasarean Agung Kotagede. Di sinilah Panembahan Senopati, pendiri Kerajaan Mataram Islam, beserta keluarga dan tokoh kerajaan lainnya dimakamkan.',
+            'Susunan ruang makam memiliki pola tertentu, baik secara horizontal maupun vertikal. Makam tidak dapat dipahami hanya sebagai kumpulan nisan, melainkan sebagai ruang yang memiliki struktur dan hierarki tersendiri melalui keberadaan gapura, kelir, dan pagar.',
           ],
         },
         {
-          heading: 'Rahasia Teknik Kosod',
+          heading: 'Gapura Paduraksa dan Kelir',
           paragraphs: [
-            'Para perajin zaman dahulu tidak menggunakan semen Portland. Mereka memakai teknik kosod: dua buah bata merah yang sudah dibakar sempurna digosok-gosokkan satu sama lain sambil dibasahi air.',
-            'Gesekan itu menghasilkan serbuk halus dari tanah liat bata yang bercampur air menjadi pasta alami. Saat ditekan, pori-pori kedua bata saling mengunci dengan sangat kuat.',
+            'Gapura Paduraksa adalah gerbang beratap penutup dengan hiasan kala—ornamen wajah raksasa bermata melotot, bertaring, dan tanpa rahang bawah—yang serupa dengan ragam hias candi kuno Hindu-Buddha. Terbagi menjadi tiga bagian (kepala, badan, dan kaki), gapura ini membatasi ruang madya mandala (njobo njero) dengan area utama mandala (njero) yang lebih sakral.',
+            'Tepat di belakang gapura terdapat kelir (aling-aling atau wrana), yakni dinding batu bata yang menutupi pandangan langsung ke ruang utama sehingga seseorang harus berbelok untuk melanjutkan langkah. Pola sirkulasi berbelok ini bermakna simbolik sebagai upaya "meredam niat buruk" sekaligus menggambarkan bahwa hati dan maksud seseorang tidak mudah ditebak.',
           ],
         },
         {
-          heading: 'Lentur Menghadapi Gempa',
+          heading: 'Pager: Batas Ruang dan Makna Material',
           paragraphs: [
-            'Keunggulan lain dari konstruksi bata kosod yang tebal adalah kemampuannya meredam getaran. Ketika gempa besar melanda Yogyakarta pada 2006, banyak struktur bata kuno Kotagede tetap bertahan kokoh sementara bangunan modern di sekitarnya retak.',
+            'Secara struktural, pager (pagar) dibedakan menjadi dua jenis: Pager Njero yang membatasi antarkawasan di dalam kompleks (mengatur ruang sakral dan profan), serta Pager Njobo sebagai batas terluar yang melindungi kesucian kawasan dari lingkungan luar.',
+            'Berdasarkan materialnya, pagar batu putih yang mengelilingi area makam melambangkan kesucian dan keabadian. Sementara itu, pagar bata merah di sekitar masjid mencerminkan karakter komunal dan kesederhanaan yang sejalan dengan fungsi masjid sebagai pusat aktivitas keagamaan dan sosial masyarakat.',
           ],
         },
       ],
     },
     {
-      id: 'masjid-tertua-yogyakarta',
-      title: 'Masjid Tertua di Yogyakarta yang Masih Berdenyut Hingga Kini',
+      id: 'masjid-gedhe-mataram-1640',
+      title: 'Masjid Gedhe Mataram Kotagede: Jejak Gotong Royong & Toleransi Sejak 1640',
       category: 'Masjid Gede',
-      readTime: '4 mnt baca',
-      image: 'assets/images/masjid-gede.jpg',
-      imageAlt: 'Serambi Masjid Gede Mataram Kotagede dengan tiang kayu jati tua dan cahaya pagi',
+      readTime: '5 mnt baca',
+      image: 'assets/images/mejid-artikel.jpg',
+      imageAlt: 'Masjid Gedhe Mataram Kotagede dengan gapura paduraksa dan halaman berpohon beringin tua',
       summary:
-        'Dibangun pada 1587, masjid ini bukan monumen mati—melainkan rumah ibadah yang terus hidup bersama warganya.',
+        'Dibangun oleh Sultan Agung pada 1640 M bersama warga Hindu dan Buddha, masjid tertua di Yogyakarta ini menyimpan banyak cerita di balik setiap sudut bangunannya.',
       routeOrder: 2,
-      relatedIds: ['gapura-berbentuk-candi', 'sendang-seliran-abad-16'],
+      relatedIds: ['arsitektur-masjid-gedhe-mataram', 'tradisi-nawu-sendang-seliran'],
       didYouKnow:
-        'Masjid Gede Mataram pernah mengalami pemugaran besar pada masa Sultan Agung dan Pakubuwono X, namun struktur tiang utama kayu jati dan tata ruang intinya tetap dipertahankan.',
+        'Tembok bata merah di sebelah kiri halaman masjid merupakan bangunan asli masa Sultan Agung yang direkatkan menggunakan air aren hingga membatu, membuatnya tetap kokoh selama ratusan tahun.',
       sections: [
         {
-          heading: 'Empat Abad Menjaga Nafas Warga',
+          heading: 'Jejak Awal dan Wringin Sepuh',
           paragraphs: [
-            'Berbeda dengan situs purbakala yang sunyi dan hanya dibuka untuk tiket masuk, Masjid Gede Mataram adalah ruang yang terus berdenyut. Lima kali sehari, azan masih berkumandang dari serambi kayunya.',
-            'Dibangun sekitar tahun 1587 atas kerja sama warga Muslim dan Hindu-Buddha Kotagede pada masa Panembahan Senopati, masjid ini menjadi penanda awal berdirinya pusat peradaban Mataram Islam.',
+            'Menjelajah Kotagede belum lengkap jika belum mengunjungi Masjid Gedhe Mataram. Berada di kompleks pemakaman raja-raja Mataram (Dusun Sayangan RT 04 Jagalan, Kecamatan Banguntapan, Bantul), masjid tertua di Yogyakarta ini dibangun oleh Sultan Agung pada tahun 1640 M.',
+            'Menariknya, pembangunan masjid dilakukan secara bergotong royong bersama masyarakat sekitar yang kala itu umumnya masih memeluk agama Hindu dan Buddha. Sebelum memasuki kompleks masjid, kamu akan melewati gapura berbentuk paduraksa dengan tembok bertuliskan huruf L—sebuah simbol toleransi Sultan Agung terhadap warga yang ikut membangun masjid.',
+            'Saat memasuki halaman, sebuah pohon beringin berusia ratusan tahun yang disebut Wringin Sepuh langsung menyambut. Konon, siapa saja yang bertapa di bawahnya hingga mendapati dua lembar daun jatuh dengan posisi satu menelungkup dan satu terlentang, keinginannya akan terkabul.',
           ],
         },
         {
-          heading: 'Keteduhan Serambi dan Soko Guru',
+          heading: 'Dua Tahap Pembangunan yang Berbeda',
           paragraphs: [
-            'Melangkah ke bagian serambi, hawa panas jalanan seketika luruh. Atap limasan yang tinggi ditopang oleh deretan tiang kayu jati kokoh yang telah melewati ratusan musim hujan.',
-            'Di bagian dalam ruang utama, mihrab berukir dan bedug tua berdiameter besar menjadi pengingat bagaimana tradisi dan ibadah berpadu tanpa tergesa.',
+            'Di bagian depan kompleks masjid terdapat sebuah prasasti berbentuk bujur sangkar berhiaskan lambang Kasunanan Surakarta. Prasasti ini mencatat bahwa pembangunan masjid dilakukan dalam dua tahap.',
+            'Tahap pertama dilakukan pada masa Sultan Agung dengan membangun inti masjid berukuran kecil yang disebut Langgar, menggunakan tiang berbahan kayu. Tahap kedua dilanjutkan oleh Raja Kasunanan Surakarta, Pakubuwono X, yang dapat dikenali dari penggunaan tiang berbahan besi.',
           ],
         },
         {
-          heading: 'Menghormati Ruang yang Hidup',
+          heading: 'Bedug Nyai Pringgit, Mimbar Palembang, dan Parit Ikonik',
           paragraphs: [
-            'Jika kamu berkunjung bertepatan dengan waktu salat, luangkan waktu sejenak untuk duduk tenang di serambi atau ikut berjamaah. Menyaksikan warga sekitar berbincang santai di pelataran masjid adalah cara terbaik merasakan sejarah yang masih bernapas.',
+            'Secara keseluruhan, bangunan masjid berbentuk limasan yang terbagi menjadi ruang inti dan serambi. Di sini terdapat bedug tua hadiah dari Nyai Pringgit yang hingga sekarang masih digunakan sebagai penanda masuk waktu salat. Di dalam masjid, tersimpan pula mimbar kayu ukir hadiah dari Sultan Palembang kepada Sultan Agung, meski kini sudah tidak lagi digunakan untuk berkhotbah.',
+            'Di sekeliling inti masjid terdapat parit yang dulunya berfungsi sebagai saluran drainase air wudu di sisi utara. Kini warga memperbaiki parit tersebut dengan memasang porselen di dasarnya untuk memelihara ikan, lengkap dengan jembatan kayu kecil bagi jemaah yang hendak beribadah.',
+          ],
+        },
+        {
+          heading: 'Tembok Bata Merah dan Cara Menuju Lokasi',
+          paragraphs: [
+            'Jika berjalan mengitari masjid, kamu akan menemukan perbedaan pada tembok di sebelah kiri halaman. Tembok batu bata merah dengan batu marmer beraksara Jawa itu merupakan bangunan asli masa Sultan Agung yang menggunakan air aren sebagai perekat alami sehingga sangat kuat.',
+            'Untuk mencapai Masjid Gedhe Mataram Kotagede, kamu bisa mengambil jalan di sebelah barat Pasar Kotagede, lalu lurus menyusuri Jalan Watu Gilang ke arah selatan hingga menemukan papan nama Masjid Agung Mataram Kotagede dan Makam Raja Mataram Kotagede.',
           ],
         },
       ],

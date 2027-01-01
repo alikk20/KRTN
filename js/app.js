@@ -9,6 +9,8 @@ const state = {
   activeCategory: 'Semua',
   activeView: 'home',
   activeArticleId: null,
+  heroIndex: 0,
+  heroTimer: null,
 };
 
 const els = {
@@ -19,7 +21,8 @@ const els = {
     article: document.getElementById('view-article'),
   },
   navLinks: document.querySelectorAll('.nav-link'),
-  heroImage: document.getElementById('hero-image'),
+  heroSlides: document.getElementById('hero-slides'),
+  heroDots: document.getElementById('hero-dots'),
   heroTitle: document.getElementById('hero-title'),
   heroSubtitle: document.getElementById('hero-subtitle'),
   filterBar: document.getElementById('category-filters'),
@@ -54,8 +57,8 @@ function init() {
       hero: {
         title: els.heroTitle.textContent.trim(),
         subtitle: els.heroSubtitle.textContent.trim(),
-        image: els.heroImage.getAttribute('src'),
-        imageAlt: els.heroImage.getAttribute('alt'),
+        image: 'assets/images/jero-makam.jpg',
+        imageAlt: 'Suasana bagian dalam kawasan Makam Raja-Raja Mataram Kotagede',
       },
     },
     categories: ['Semua', ...new Set(window.ARTICLES.map((a) => a.category))],
@@ -158,10 +161,65 @@ function showView(viewName) {
 
 function renderHero() {
   const { hero } = state.data.site;
-  els.heroImage.src = hero.image;
-  els.heroImage.alt = hero.imageAlt;
   els.heroTitle.textContent = hero.title;
   els.heroSubtitle.textContent = hero.subtitle;
+
+  const slides =
+    Array.isArray(hero.heroImages) && hero.heroImages.length > 0
+      ? hero.heroImages
+      : [{ src: hero.image, alt: hero.imageAlt }];
+
+  els.heroSlides.innerHTML = slides
+    .map(
+      (item, idx) => `
+      <img
+        src="${item.src}"
+        alt="${escapeHtml(item.alt || hero.title)}"
+        class="hero-slide${idx === 0 ? ' is-active' : ''}"
+        loading="${idx === 0 ? 'eager' : 'lazy'}"
+      />
+    `
+    )
+    .join('');
+
+  els.heroDots.innerHTML = '';
+  if (slides.length > 1) {
+    slides.forEach((_, idx) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = `hero-dot${idx === 0 ? ' is-active' : ''}`;
+      dot.setAttribute('aria-label', `Tampilkan gambar ${idx + 1}`);
+      dot.addEventListener('click', () => {
+        setHeroSlide(idx);
+        startHeroAutoplay(slides.length);
+      });
+      els.heroDots.appendChild(dot);
+    });
+    startHeroAutoplay(slides.length);
+  }
+}
+
+function setHeroSlide(index) {
+  state.heroIndex = index;
+  const slideEls = els.heroSlides.querySelectorAll('.hero-slide');
+  const dotEls = els.heroDots.querySelectorAll('.hero-dot');
+
+  slideEls.forEach((el, idx) => {
+    el.classList.toggle('is-active', idx === index);
+  });
+  dotEls.forEach((el, idx) => {
+    el.classList.toggle('is-active', idx === index);
+  });
+}
+
+function startHeroAutoplay(totalSlides) {
+  if (state.heroTimer) {
+    clearInterval(state.heroTimer);
+  }
+  state.heroTimer = setInterval(() => {
+    const nextIndex = (state.heroIndex + 1) % totalSlides;
+    setHeroSlide(nextIndex);
+  }, 5000);
 }
 
 function renderFilters() {
