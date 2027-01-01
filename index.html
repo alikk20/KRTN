@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRTN — Kotagede Heritage Archive</title>
+  <meta
+    name="description"
+    content="Portal editorial sejarah digital kawasan Masjid Gede Mataram dan Makam Raja-Raja Kotagede, Yogyakarta."
+  />
+  <meta name="theme-color" content="#FAF7F2" />
+
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Minimalist Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#beranda" class="brand" data-nav="home" aria-label="KRTN Beranda">
+        <span class="brand-logo">KRTN</span>
+        <span class="brand-sub">Kotagede Heritage Archive</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link is-active" data-nav="home">Beranda</a>
+        <a href="#jelajah" class="nav-link" data-nav="route">Jelajah Titik</a>
+        <a href="#tentang" class="nav-link" data-nav="about">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main">
+    <!-- ==================== VIEW: BERANDA ==================== -->
+    <section id="view-home" class="view is-active" aria-label="Beranda">
+      <!-- Hero Section (aeon.co inspired) -->
+      <div class="hero-wrapper">
+        <article class="hero-card" id="hero-section">
+          <div class="hero-media">
+            <img
+              id="hero-image"
+              src="assets/images/hero-kotagede.jpg"
+              alt="Suasana pagi di gerbang bata merah Masjid Gede Mataram Kotagede, Yogyakarta"
+              loading="eager"
+            />
+            <div class="hero-scrim" aria-hidden="true"></div>
+          </div>
+          <div class="hero-content">
+            <span class="hero-kicker">Edisi Kotagede · Yogyakarta</span>
+            <h1 class="hero-title" id="hero-title">
+              Menyusuri Jejak Awal Mataram di Sudut Bata Merah Kotagede
+            </h1>
+            <p class="hero-subtitle" id="hero-subtitle">
+              Panduan cerita singkat untuk memahami makna di balik gapura, masjid tertua, sendang, hingga kompleks makam raja-raja—langsung dari genggamanmu.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Quick Category Filter (Thumb-friendly Horizontal Scroll on Mobile) -->
+      <div class="filter-bar-container">
+        <div class="filter-bar" id="category-filters" role="tablist" aria-label="Filter kategori cerita">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- Editorial Article Grid -->
+      <div class="container">
+        <div class="section-meta-row">
+          <h2 class="section-heading">Cerita Pilihan</h2>
+          <span class="article-count" id="article-count">6 cerita</span>
+        </div>
+
+        <div class="editorial-grid" id="editorial-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: JELAJAH TITIK ==================== -->
+    <section id="view-route" class="view" aria-label="Jelajah Titik" hidden>
+      <div class="container narrow-container">
+        <header class="page-header">
+          <span class="page-kicker">Rute Jalan Kaki</span>
+          <h1 class="page-title">Jelajah Titik Kawasan</h1>
+          <p class="page-intro">
+            Ikuti urutan rute lapangan berikut dari gerbang depan hingga kompleks makam. Ketuk setiap titik untuk membaca cerita sejarahnya sambil melangkah.
+          </p>
+        </header>
+
+        <ol class="route-timeline" id="route-timeline">
+          <!-- Populated dynamically by JS -->
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: TENTANG ==================== -->
+    <section id="view-about" class="view" aria-label="Tentang KRTN" hidden>
+      <div class="container reading-container">
+        <header class="page-header">
+          <span class="page-kicker">Tentang Arsip Ini</span>
+          <h1 class="page-title">Mengenal KRTN</h1>
+        </header>
+
+        <div class="about-body">
+          <p class="lead-paragraph">
+            <strong>KRTN (Kotagede Heritage Archive)</strong> adalah portal editorial sejarah digital yang dirancang khusus untuk menemani langkah pengunjung di kawasan Masjid Gede Mataram dan Makam Raja-Raja Kotagede, Yogyakarta.
+          </p>
+          <p>
+            Banyak pengunjung datang ke kawasan ini karena terpikat oleh suasana bata merah dan arsitektur klasiknya. Namun di balik setiap sudutnya, tersimpan kisah diplomasi budaya, kesederhanaan, dan sejarah berdirinya Mataram Islam pada abad ke-16.
+          </p>
+          <p>
+            Kami menyusun cerita-cerita ini dalam format <em>micro-storytelling</em> yang ringkas agar nyaman dibaca langsung melalui ponsel saat kamu sedang berdiri di pelataran gapura, berteduh di serambi masjid, atau duduk di tepi Sendang Seliran.
+          </p>
+
+          <aside class="did-you-know-box">
+            <div class="dyk-label">Etika Berkunjung Singkat</div>
+            <p>
+              Kawasan Masjid Gede Mataram dan Makam Raja-Raja adalah ruang ibadah dan ziarah yang masih aktif. Jaga ketenangan suara, kenakan pakaian yang sopan, dan patuhi tanda larangan memotret di area inti makam.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: DETAIL ARTIKEL (READING VIEW) ==================== -->
+    <section id="view-article" class="view" aria-label="Detail Artikel" hidden>
+      <div class="reading-container">
+        <div class="reading-topbar">
+          <button type="button" class="back-btn" id="btn-back-home">
+            <span aria-hidden="true">←</span> Kembali ke Beranda
+          </button>
+        </div>
+
+        <article class="article-detail" id="article-detail-content">
+          <!-- Populated dynamically by JS -->
+        </article>
+
+        <!-- Related Stories -->
+        <section class="related-section" id="related-section" aria-label="Lanjut Baca Cerita Terkait">
+          <h2 class="related-heading">Lanjut Baca Cerita Terkait</h2>
+          <div class="related-grid" id="related-grid">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">KRTN</span>
+        <span class="footer-tagline">Kotagede Heritage Archive · Yogyakarta</span>
+      </div>
+      <p class="footer-note">
+        Arsip cerita digital kawasan Masjid Gede Mataram &amp; Makam Raja-Raja Kotagede.
+      </p>
+    </div>
+  </footer>
+
+  <script src="data/articles.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
